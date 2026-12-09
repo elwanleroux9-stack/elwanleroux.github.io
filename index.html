@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio - Elwan Leroux</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    line-height:1.6;
+    background:#f4f7fa;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#003366,#0055aa);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.2rem;
+}
+
+nav{
+    background:#001f3f;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    flex-wrap:wrap;
+}
+
+nav li{
+    margin:0 15px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    display:block;
+    padding:15px;
+}
+
+nav a:hover{
+    background:#0055aa;
+}
+
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+h2{
+    color:#003366;
+    margin-bottom:20px;
+    border-left:5px solid #0055aa;
+    padding-left:10px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    padding:25px;
+    margin-bottom:25px;
+    box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.comp-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.comp{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+}
+
+.badge{
+    display:inline-block;
+    background:#0055aa;
+    color:white;
+    padding:5px 10px;
+    border-radius:20px;
+    margin:3px;
+    font-size:0.9rem;
+}
+
+.timeline{
+    border-left:3px solid #0055aa;
+    padding-left:20px;
+}
+
+.timeline-item{
+    margin-bottom:30px;
+}
+
+footer{
+    background:#001f3f;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+ul{
+    margin-left:20px;
+}
+
+.hero{
+    font-size:1.2rem;
+    max-width:900px;
+    margin:auto;
+}
+
+.skill{
+    margin-top:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Elwan Leroux</h1>
+    <p>Étudiant en BUT Génie Industriel et Maintenance</p>
+    <div class="hero">
+        Passionné par la maintenance industrielle, l'électromécanique et l'aéronautique.
+        Mon objectif est de contribuer à la fiabilité et à la performance des systèmes techniques complexes.
+    </div>
+</header>
+
+<nav>
+<ul>
+<li><a href="#profil">Profil</a></li>
+<li><a href="#competences">Compétences</a></li>
+<li><a href="#projets">Projets</a></li>
+<li><a href="#formation">Formation</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="profil">
+<h2>À propos</h2>
+
+<div class="card">
+<p>
+Actuellement en troisième année de BUT Génie Industriel et Maintenance à l'IUT de Saint-Malo,
+je développe des compétences en maintenance, électromécanique, hydraulique, pneumatique,
+électricité industrielle et gestion de projets techniques.
+</p>
+
+<br>
+
+<p>
+Mes expériences chez VITALAC, EDF, TIMAC AGRO, SDEM et ADMS m'ont permis d'acquérir
+une solide expérience terrain ainsi qu'une compréhension globale des systèmes industriels.
+</p>
+
+<br>
+
+<p>
+Passionné par l'aéronautique civile et militaire, je souhaite orienter ma carrière vers la maintenance aéronautique.
+</p>
+</div>
+
+</section>
+
+<section id="competences">
+
+<h2>Compétences du BUT GIM</h2>
+
+<div class="comp-grid">
+
+<div class="comp">
+<h3>Maintenir</h3>
+<p>Maintenir un système pluritechnique en condition opérationnelle.</p>
+<div class="skill">
+<span class="badge">GMAO</span>
+<span class="badge">Diagnostic</span>
+<span class="badge">Maintenance préventive</span>
+<span class="badge">Maintenance corrective</span>
+</div>
+</div>
+
+<div class="comp">
+<h3>Améliorer</h3>
+<p>Analyser et optimiser les performances d'un système.</p>
+<div class="skill">
+<span class="badge">Analyse technique</span>
+<span class="badge">Cahier des charges</span>
+<span class="badge">Amélioration continue</span>
+</div>
+</div>
+
+<div class="comp">
+<h3>Installer</h3>
+<p>Préparer et installer un équipement industriel.</p>
+<div class="skill">
+<span class="badge">Électricité</span>
+<span class="badge">Hydraulique</span>
+<span class="badge">Lecture de plans</span>
+</div>
+</div>
+
+<div class="comp">
+<h3>Manager</h3>
+<p>Participer à l'organisation d'un service maintenance.</p>
+<div class="skill">
+<span class="badge">Suivi d'activité</span>
+<span class="badge">Organisation</span>
+<span class="badge">Communication</span>
+</div>
+</div>
+
+<div class="comp">
+<h3>Sécuriser</h3>
+<p>Garantir la sécurité des personnes et des équipements.</p>
+<div class="skill">
+<span class="badge">Habilitations électriques</span>
+<span class="badge">Prévention des risques</span>
+<span class="badge">Qualité</span>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<section id="projets">
+
+<h2>Projets et expériences</h2>
+
+<div class="timeline">
+
+<div class="timeline-item card">
+<h3>VITALAC - Intégration d'un broyeur dans la GMAO</h3>
+<p><strong>Compétence principale :</strong> Maintenir</p>
+
+<ul>
+<li>Analyse du nouvel équipement.</li>
+<li>Intégration du broyeur dans la GMAO.</li>
+<li>Suivi des activités de maintenance.</li>
+<li>Participation à l'organisation de la maintenance préventive.</li>
+</ul>
+</div>
+
+<div class="timeline-item card">
+<h3>EDF - Barrage de la Rance</h3>
+<p><strong>Compétence principale :</strong> Améliorer</p>
+
+<ul>
+<li>Rédaction de trois cahiers des charges.</li>
+<li>Analyse du besoin technique.</li>
+<li>Travail au sein du bureau d'études.</li>
+<li>Participation à des projets d'amélioration.</li>
+</ul>
+</div>
+
+<div class="timeline-item card">
+<h3>TIMAC AGRO</h3>
+<p><strong>Compétence principale :</strong> Installer</p>
+
+<ul>
+<li>Installation d'une armoire électrique.</li>
+<li>Mise en œuvre sur une pompe hydraulique.</li>
+<li>Découverte du fonctionnement d'un service maintenance électrique.</li>
+</ul>
+</div>
+
+<div class="timeline-item card">
+<h3>SDEM</h3>
+
+<ul>
+<li>Interventions de maintenance.</li>
+<li>Travaux chez les particuliers et professionnels.</li>
+<li>Application des procédures de sécurité.</li>
+</ul>
+
+</div>
+
+<div class="timeline-item card">
+<h3>ADMS</h3>
+
+<ul>
+<li>Installation de prises électriques.</li>
+<li>Pose de réseaux informatiques.</li>
+<li>Installation d'équipements électriques.</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="formation">
+
+<h2>Formation</h2>
+
+<div class="card">
+
+<h3>BUT Génie Industriel et Maintenance</h3>
+<p>IUT de Saint-Malo - 2023 à aujourd'hui</p>
+
+<br>
+
+<h3>Baccalauréat Professionnel MEI</h3>
+<p>Lycée Maupertuis - Saint-Malo</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2>Compétences techniques</h2>
+
+<div class="card">
+
+<span class="badge">Electromécanique</span>
+<span class="badge">Mécanique</span>
+<span class="badge">Hydraulique</span>
+<span class="badge">Pneumatique</span>
+<span class="badge">Automatisme</span>
+<span class="badge">Contrôle non destructif</span>
+<span class="badge">SolidWorks</span>
+<span class="badge">LabVIEW</span>
+<span class="badge">Automation Studio</span>
+<span class="badge">Grafcet</span>
+<span class="badge">Ladder</span>
+<span class="badge">WinRelais</span>
+<span class="badge">GMAO</span>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="card">
+
+<p><strong>Elwan Leroux</strong></p>
+<p>La Richardais (35)</p>
+<p>📧 elwanleroux9@gmail.com</p>
+<p>📱 07 62 35 16 24</p>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 - Portfolio d'Elwan Leroux | BUT Génie Industriel et Maintenance
+</footer>
+
+</body>
+</html>
